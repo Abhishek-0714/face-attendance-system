@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Face Attendance System</title>
+    <!-- <link rel="stylesheet" type="text/css" href="F:/face-attendance-complete/face-attendance-system/static/style.css"> -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <section class="Box">
+         <!-- <h1.>Face Recognition Attendance</h1> -->
+     <h1 class="head">Face Recognition Attendance</h1>
+    <form action="/register" method="post">
+        <input type="text" name="username" placeholder="Enter Name" required>
+        <button type="submit">Register Face</button>
+    </form>
+    <form action="/mark" method="post">
+        <button type="submit">Mark Attendance</button>
+    </form>
+    <form action="/records" method="get">
+        <button type="submit">View Records</button>
+    </form>
+    <p>{{ message }}</p></section>
+   
+</body>
+</html>
